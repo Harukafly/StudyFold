@@ -172,7 +172,7 @@ body .question32{line-height:var(--lh31)}
 <script>
 document.querySelector('main').innerHTML='<p>正在准备知序精选版</p><progress max=4 value=0></progress>'
 Promise.all([0,1,2,3].map(async i=>{
- let res=await fetch('bank'+i+'.json?v=01f50d4cfa85b7')
+ let res=await fetch('bank'+i+'.json?v=614e8d54d08662')
  if(!res.ok)throw Error()
  let g=await res.json()
  document.querySelector('progress').value++
