@@ -1,5 +1,5 @@
-const id='studyfold-319bd5056cf664'
-self.addEventListener('install',e=>e.waitUntil(caches.open(id).then(c=>c.addAll(['./','icon192.png','icon512.png','manifest.webmanifest',...[0,1,2,3].map(i=>'bank'+i+'.json?v=af8efb52df70a0')])).then(()=>self.skipWaiting())))
+const id='studyfold-848f4e640d137d'
+self.addEventListener('install',e=>e.waitUntil(caches.open(id).then(c=>c.addAll(['./','icon192.png','icon512.png','manifest.webmanifest',...[0,1,2,3].map(i=>'bank'+i+'.json?v=01f50d4cfa85b7')])).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('studyfold-')&&k!==id).map(k=>caches.delete(k)))).then(()=>self.clients.claim())))
 self.addEventListener('fetch',e=>{
  let r=e.request
